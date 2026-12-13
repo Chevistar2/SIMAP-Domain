@@ -1,0 +1,14 @@
+target/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+*.log
+*.sql
+*.db
+.idea/
+.vscode/
+*.iml
+.DS_Store

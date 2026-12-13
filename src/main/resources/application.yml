@@ -1,0 +1,27 @@
+server:
+  address: 127.0.0.1
+  port: 8083
+spring:
+  application:
+    name: simap-domain-service-nuevo
+  datasource:
+    url: jdbc:h2:mem:simap;DB_CLOSE_DELAY=-1;MODE=MySQL
+    username: sa
+    password: ''
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: create-drop
+simap:
+  jwt:
+    secret-base64: ${JWT_SECRET_BASE64}
+  prestamos:
+    dias: ${SIMAP_PRESTAMO_DIAS:3}
+    cupo: ${SIMAP_PRESTAMO_CUPO:3}
+  avisos:
+    anticipacion-horas: ${SIMAP_AVISO_HORAS:24}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
